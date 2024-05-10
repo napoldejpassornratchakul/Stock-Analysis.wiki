@@ -1,3 +1,3 @@
 Welcome to the Stock-prediction wiki!
 
-10/4/2567: Improvement the proposal 
+[Project Proposal](https://docs.google.com/document/d/1W3-sXkH3IEhhQ5J34V75y0qTaM7smmx63rM3nwzxm_s/edit#heading=h.brkgjcw3i7fl)
