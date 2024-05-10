@@ -8,3 +8,8 @@
 |  3    |Build a user interface or dashboard for my stock analysis tool, if applicable.|
 |   |Gather feedback from users or stakeholders and make any necessary adjustments or improvements based on their input.|
 |       |Finalize documentation for the project, including user guides, technical documentation, and code comments. Prepare for deployment to production or distribution to users.|
+
+
+| Week | Milestone |
+|----------------------------------|-----------------|
+|  1   | Define a project goals and 
