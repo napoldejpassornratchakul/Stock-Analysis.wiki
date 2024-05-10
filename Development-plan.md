@@ -10,6 +10,8 @@
 |       |Finalize documentation for the project, including user guides, technical documentation, and code comments. Prepare for deployment to production or distribution to users.|
 
 
-| Week | Milestone |
-|----------------------------------|-----------------|
-|  1   | Define a project goals and 
+Week| Milestone|
+|----------------|--------|
+|  1  | The development environment is set up, including the selection of programming languages, frameworks, and tools. Data collection scripts are in place, and initial data gathering has begun.|
+|2|data preprocessing is completed, and the dataset is cleaned and ready for analysis. Feature engineering is also finished, and additional features are created from the raw data. Exploratory data analysis (EDA) is conducted, providing insights into the dataset|
+|3|he stock analysis tool is deployed and fully functional. User interface elements or dashboards are created if applicable.|
