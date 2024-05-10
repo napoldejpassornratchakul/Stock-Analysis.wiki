@@ -4,4 +4,6 @@ Welcome to the Stock Analysis wiki!
 
 [Development plan](https://github.com/napoldejpassornratchakul/Stock-Analysis/wiki/Development-plan)
 
-[Design Documents and UML Diagram]()
+[Design Documents and UML Diagram](https://github.com/napoldejpassornratchakul/Stock-Analysis/wiki/Design-Documents-and-UML-Diagram)
+
+[How to install]()
