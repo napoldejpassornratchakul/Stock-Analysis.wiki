@@ -6,4 +6,4 @@ Welcome to the Stock Analysis wiki!
 
 [Design Documents and UML Diagram](https://github.com/napoldejpassornratchakul/Stock-Analysis/wiki/Design-Documents-and-UML-Diagram)
 
-[How to install]()
+[How to install](https://github.com/napoldejpassornratchakul/Stock-Analysis/wiki/How-to-install)
