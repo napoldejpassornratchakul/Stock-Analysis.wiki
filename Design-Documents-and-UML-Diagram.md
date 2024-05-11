@@ -1,3 +1,3 @@
 UML Diagram
 
-![UML Diagram][pic/UMl Design.png]
+![UML Diagram][pic/UML design.png]
